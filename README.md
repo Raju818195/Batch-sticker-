@@ -50,7 +50,6 @@ if uploaded_file is not None:
     
     gray = cv2.cvtColor(np.asarray(image), cv2.COLOR_RGB2GRAY)
     text = pytesseract.image_to_string(gray)
-    
     # बैच नंबर फ़िल्टर
     match = re.search(r'[A-Za-z0-9-]+', text)
     batch_no = match.group(0) if match else text
@@ -62,7 +61,6 @@ if uploaded_file is not None:
     qr.make(fit=True)
     img = qr.make_image()
     img.save('batch_qr.png')
-    
     st.image('batch_qr.png', caption='तैयार QR कोड')
 streamlit
 opencv-python,

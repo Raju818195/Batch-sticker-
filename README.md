@@ -64,3 +64,8 @@ if uploaded_file is not None:
     img.save('batch_qr.png')
     
     st.image('batch_qr.png', caption='तैयार QR कोड')
+streamlit
+opencv-python,
+pytesseract,
+Pillow,
+numpy, qr code
